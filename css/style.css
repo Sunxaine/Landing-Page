@@ -1,0 +1,28 @@
+.cabeçalho{
+    font-size: 12px;
+    padding: 10px;               
+    border: 1px solid #333333;   
+    margin-left: 10%;               
+    background-color: #f4f4f9;  
+    box-sizing: border-box;         
+    display: flex;
+    justify-content: flex-end;
+    
+}
+.cabeçalho.logo{
+
+    width: fit-content;
+    height: fit-content;
+    font-size: 24px;
+    padding-left: 0%;
+    margin:0%;          
+}
+
+.cabeçalho.link{
+
+    width: fit-content;
+    height: fit-content;
+    font-size: 10px;
+    padding: 0%;
+    margin:0%;          
+}
