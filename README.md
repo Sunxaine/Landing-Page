@@ -18,7 +18,7 @@
 #    Tamanho da fonte: 18px
 #    Cor: #E5E7EB
 
-# Botão e "Call to Action" planos de fundo devem ser #3882F6
+# Botões e "Call to Action" devem ter o plano de fundo: #3882F6
 
 # informação do cabeçalho:
 #    Tamanho da fonte: 36px
