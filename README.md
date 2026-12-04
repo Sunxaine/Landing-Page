@@ -3,7 +3,7 @@
 
 # Fonte: Roboto
 
-# A cor para "header", "hero section" e "footer" deve ser: #1F2937
+# A cor de fundo para "header", "hero section" e "footer" deve ser: #1F2937
 
 # O texto da logo deve conter:
 #    tamanho da fonte: 24px
@@ -31,3 +31,38 @@
 #    Cor: #1F2937
 #    Peso: 300
 #    Estilo da fonte: italic
+
+
+
+# Some fonts, colors and sizes are as follows:
+
+# Font: Roboto
+
+# Dark background color (header, hero section and footer): #1F2937
+
+# Logo text:
+#    Font size: 24px
+#    Color: #F9FAF8
+
+# Hero section main text (“This website is awesome”):
+#   Font size: 48px
+#   Color: #F9FAF8
+#   Weight: 900
+
+# Hero secondary text (“This website has some subtext…”) and header links:
+#   Font size: 18px
+#   Color: #E5E7EB'
+
+#   Button and “Call to action” background color: #3882F6
+
+# Information heading:
+#   Font size: 36px
+#   Color: #1F2937
+#   Weight: 900
+
+# Quote:
+#   Background color: #E5E7EB
+#   Font size: 36px
+#   Color: #1F2937
+#   Weight: 300
+#   Font style: italic ss

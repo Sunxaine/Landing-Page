@@ -1,56 +1,112 @@
 * {
-    font-family: Roboto;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+    font-weight: 300;
+    font-size: 18px;
+
+    margin: 0%;
+    padding: 0%;
+    
 }
 
 .header{
-    font-size: 12px;
-    padding: 10px;               
-    border: 1px solid #333333;   
-    margin-left: 10%;               
-    background-color: #f4f4f9;
-    width: 100%;  
-    height: 70px;  
-    box-sizing: border-box;         
-    display: flex;
-    justify-content: flex-end;
+    color: #f9fafb;
     background-color: #1F2937;
 }
 
-.header-logo{
-    width: fit-conten;
-    height: fit-content;
+.header-logo{ 
+    position: absolute;
+    top: 10px;
+    left: 20%;
+    
     font-size: 24px;
+    font-weight: 900;
     color: #F9FAF8;
-    padding-left: 0%;
-    margin:0%;          
 }
 
 .header-link{
-    width: fit-content;
-    height: fit-content;
-    font-size: 10px;
-    padding: 0%;
-    margin:0%;          
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 15px;
 }
 
+
 .principal{
-    background-color: #1F2937;
+    padding: 50px;
+
+    display: flex;
+    gap: 10px;
+
 }
 
 .principal-titulo{
     font-size: 48px;
-    color: #F9FAF8;
     font-weight: 900;
 }
 
-.principal-texto{
-    font-size: 18px;
-    color: #E5E7EB;
+.coluna-texto{
 }
 
+.principal-imagem{
+    color: #F9FAF8;
+}
+
+.coluna-imagem{
+    background-color: #6d747d;
+
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.secundario{}
+
+.secundario-titulo{}
+
+.secundario-texto{}
+
+
+.citacao{}
+
+.citacao-texto{}
+
+.citacao-nome{}
+
+
+.anuncio{}
+
+.anuncio-titulo{}
+
+.anuncio-texto{}
+
+
+.rodape{}
+
+.rodape-texto{}
+
+
 button{
-    background-color: #3882F6;
-    font-size: 12px;
-    color: #E5E7EB;
+
+/* removendo aparencia e animação padrão do botão */
+    border: none;
+    transition: none;
+    animation: nome;
+
+
+    border-radius: 7px;
+    background-color:#3b82f6;
+    color: #F9FAF8;
+
+    padding: 5px;
+    padding-inline: 25px;
 }
 
